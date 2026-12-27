@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">XPulse</string>
+    <string name="subtitle_demo">DEMO</string>
+    <string name="subtitle_live">AO VIVO</string>
+    <string name="unread_badge">%1$d novos</string>
+    <string name="all_caught_up">Tudo lido</string>
+    <string name="action_refresh">Atualizar</string>
+    <string name="action_settings">Configurar</string>
+    <string name="action_mark_read">Marcar lido</string>
+    <string name="action_mark_unread">Marcar não lido</string>
+    <string name="action_mark_all_read">Ler todos</string>
+    <string name="action_back">Voltar</string>
+    <string name="action_add_feed">Adicionar feed</string>
+    <string name="action_remove">Remover</string>
+    <string name="action_test_notification">Testar alerta</string>
+    <string name="action_clear_cache">Limpar cache</string>
+    <string name="action_retry">Tentar novamente</string>
+
+    <string name="tag_retweet">RT</string>
+    <string name="tag_reply">Resposta</string>
+    <string name="tag_media">Mídia</string>
+
+    <string name="empty_title">Nenhum post ainda</string>
+    <string name="empty_subtitle">Adicione um feed RSS ou JSON em Configurar, ou ative o modo Demo.</string>
+    <string name="error_sync">Falha ao sincronizar: %1$s</string>
+    <string name="error_invalid_url">Use uma URL http:// ou https:// válida</string>
+    <string name="error_duplicate_url">Feed já adicionado</string>
+    <string name="toast_feed_added">Feed adicionado</string>
+    <string name="toast_cache_cleared">Cache limpo</string>
+    <string name="toast_test_sent">Alerta de teste enviado</string>
+    <string name="toast_notifications_denied">Permissão de notificação negada</string>
+
+    <string name="settings_title">Configurar</string>
+    <string name="settings_section_source">Fontes de feed</string>
+    <string name="settings_section_sync">Sincronização e alertas</string>
+    <string name="settings_demo_mode">Modo Demo</string>
+    <string name="settings_demo_mode_on">Exibindo posts de exemplo</string>
+    <string name="settings_demo_mode_off">Usando feeds configurados</string>
+    <string name="settings_add_feed_hint">Cole ou dite a URL RSS/JSON</string>
+    <string name="settings_feeds_count">%1$d feed(s) ativo(s)</string>
+    <string name="settings_no_feeds">Nenhum feed personalizado</string>
+    <string name="settings_sync_interval">Intervalo</string>
+    <string name="interval_off">Desativado</string>
+    <string name="interval_15m">A cada 15 min</string>
+    <string name="interval_30m">A cada 30 min</string>
+    <string name="interval_60m">A cada 1 hora</string>
+    <string name="interval_180m">A cada 3 horas</string>
+    <string name="settings_notifications">Alertas</string>
+    <string name="settings_notifications_on">Vibrar com novos posts</string>
+    <string name="settings_notifications_off">Silenciado</string>
+    <string name="settings_last_sync">Última sync: %1$s</string>
+    <string name="settings_never_synced">Ainda não sincronizado</string>
+    <string name="settings_total_posts">%1$d posts em cache</string>
+
+    <string name="detail_title">Post</string>
+    <string name="detail_has_media">Contém mídia anexada</string>
+    <string name="detail_source">Fonte: %1$s</string>
+
+    <string name="notif_channel_name">Novos posts</string>
+    <string name="notif_channel_desc">Alertas quando novos posts do X chegam pelos seus feeds</string>
+    <string name="notif_summary_title">%1$d novos posts no XPulse</string>
+    <string name="notif_summary_text">Toque para abrir a timeline no relógio</string>
+    <string name="notif_test_author">XPulse Watch</string>
+    <string name="notif_test_text">Os alertas estão funcionando no seu Galaxy Watch 7!</string>
+</resources>

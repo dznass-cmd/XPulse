@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="xpulse_bg">#000000</color>
+    <color name="xpulse_surface">#16181C</color>
+    <color name="xpulse_accent">#1D9BF0</color>
+    <color name="ic_launcher_background">#0A0E14</color>
+</resources>

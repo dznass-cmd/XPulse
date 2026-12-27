@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle circular radar pulse ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,24 A30,30 0 1,0 84,54"
+        android:strokeWidth="3.5"
+        android:strokeColor="#1D9BF0"
+        android:strokeAlpha="0.5"
+        android:strokeLineCap="round" />
+    <!-- Pulse dot -->
+    <path
+        android:fillColor="#1D9BF0"
+        android:pathData="M78,31 A4.5,4.5 0 1,0 78,40 A4.5,4.5 0 1,0 78,31 Z" />
+    <!-- Bold stylized X glyph -->
+    <path
+        android:fillColor="#F7F9F9"
+        android:pathData="M37,35 L44.5,35 L54,48 L63.5,35 L71,35 L57.8,53 L72,73 L64.5,73 L54,58.5 L43.5,73 L36,73 L50.2,53 Z" />
+</vector>
